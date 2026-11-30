@@ -1,0 +1,4 @@
+#ifndef ENODIAEQ_BIQUAD_H
+#define ENODIAEQ_BIQUAD_H
+
+#endif //ENODIAEQ_BIQUAD_H

@@ -1,0 +1,6 @@
+workspace/
+build/
+cmake-build-*/
+.idea/
+*.o
+enodiaeq

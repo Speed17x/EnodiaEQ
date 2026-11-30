@@ -1,0 +1,4 @@
+#ifndef ENODIAEQ_EQ_TYPES_H
+#define ENODIAEQ_EQ_TYPES_H
+
+#endif //ENODIAEQ_EQ_TYPES_H
